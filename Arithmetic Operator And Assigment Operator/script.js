@@ -6,3 +6,4 @@ console.log(add); // Answer is 50 ;
 
 ////////////////////////////////////////
 
+//Assigment
