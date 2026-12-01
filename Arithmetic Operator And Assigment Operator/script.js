@@ -1,1 +1,3 @@
-let num1
+let num1 = 20;
+let num2 = 30;
+let add
