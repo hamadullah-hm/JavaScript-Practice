@@ -7,7 +7,7 @@ console.log(add); // Answer is 50 ;
 ////////////////////////////////////////
 
  let a = 10;
- let b = 2;
- a =+ b;  // Assignment Operator short hand of arithmeric Operator
+//  let b = 2;
+ a += 20;  // Assignment Operator short hand of arithmeric Operator
 
  console.log(a);
