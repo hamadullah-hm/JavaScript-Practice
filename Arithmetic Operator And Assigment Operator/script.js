@@ -10,4 +10,4 @@ console.log(add); // Answer is 50 ;
  let b = 8;
  a += b;
 
- con
+ console.log(a);
