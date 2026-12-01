@@ -8,6 +8,6 @@ console.log(add); // Answer is 50 ;
 
  let a = 10;
  let b = 2;
- a = a + b;  // Assignment Operator 
+ a = a + b;  // Assignment Operator short hand of 
 
  console.log(a);
