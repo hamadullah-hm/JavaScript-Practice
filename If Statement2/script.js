@@ -2,5 +2,5 @@
 
 let  marks = +prompt("Enter Your Marks");
 
-if(marks )
+if(marks >= )
 
