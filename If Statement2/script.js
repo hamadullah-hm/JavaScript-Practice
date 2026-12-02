@@ -6,5 +6,5 @@ if(marks >= 80){
     alert("GradeA")
 }else if(marks >=70 &&  marks < 60 ){
     alert("gradeB")
-}
+}else()
 
