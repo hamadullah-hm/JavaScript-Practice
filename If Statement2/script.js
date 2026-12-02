@@ -4,5 +4,5 @@ let  marks = +prompt("Enter Your Marks");
 
 if(marks >= 80){
     alert("GradeA")
-}else if(marks )
+}else if(marks <)
 
