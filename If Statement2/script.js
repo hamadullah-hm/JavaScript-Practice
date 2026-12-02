@@ -3,6 +3,6 @@
 let  marks = +prompt("Enter Your Marks");
 
 if(marks >= 80){
-    alert("Grade")
+    alert("GradeA")
 }
 
