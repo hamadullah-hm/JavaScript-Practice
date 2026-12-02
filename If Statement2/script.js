@@ -1,4 +1,4 @@
 //Student =============Result
 
-let +prompt("Enter Your Marks");
+let  mar+prompt("Enter Your Marks");
 
