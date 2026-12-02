@@ -1,3 +1,3 @@
 //Student =============Result
 
-let +prompt[]
+let +prompt["Enter Your Marks"]
