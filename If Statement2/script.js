@@ -7,6 +7,6 @@ if(marks >= 80){
 }else if(marks >=70 &&  marks < 60 ){
     alert("gradeB")
 }else{
-    alert("yo")
+    alert("yout grade is C");
 }
 
