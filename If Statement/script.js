@@ -32,6 +32,6 @@ if(age >=30 && age <70 ){
     alert("your ticket is 500 rupees");
 }
 
-else{
+else{D
     alert("you are also free");
 }
