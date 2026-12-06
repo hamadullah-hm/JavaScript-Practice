@@ -3,4 +3,4 @@ let drive;
 drive = age>=18 ? "Yes you can drive"
  : "You can,t drive";
 
-document.write(b)
+document.write(drive)
