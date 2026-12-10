@@ -4,5 +4,5 @@ let b = 10
 if(a >= b){
     alert("A is Greater Then B");
 }else{
-    alert("B is Greater");
+    alert("B is Greater Then A");
 }
