@@ -1,6 +1,6 @@
 function myIntro(){
     console.log("Me Hamad Ullah");
-     console.log("From Pakistan");
+     document.write("From Pakistan");
      
 }
 
