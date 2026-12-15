@@ -8,7 +8,7 @@
 
 function intro(fname,lname){
      document.write("Hello" +  " " + fname + " "  +  lname );
-     document.write(<br>")
+     document.write("<br>")
 }
 
 
