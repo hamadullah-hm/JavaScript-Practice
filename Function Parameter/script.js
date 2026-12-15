@@ -11,4 +11,4 @@ function intro(fname,lname){
 }
 
 
-intro("amna", "malik");
+intro("amna", "malik);
