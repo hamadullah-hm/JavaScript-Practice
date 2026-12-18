@@ -1,4 +1,4 @@
 function action() {
-    document.write("Hello jan")
+    console("Hello jan")
     
 }
