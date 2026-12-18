@@ -1,3 +1,3 @@
-function alert() {
+function action() {
     alert("Hello jan")
 }
