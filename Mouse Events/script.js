@@ -1,4 +1,4 @@
 function action() {
-    console.log("Hello jan")
+    alert("Hello jan")
     
 }
