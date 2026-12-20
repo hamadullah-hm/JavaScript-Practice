@@ -19,7 +19,8 @@
                 margin-left:490px;
                 border-radius: 5px;
              border-radius: 50px;
-
+    box-shadow: 0px 0px 0px 0px #7c7c7e, 0px 2px 20px 0px #9b9b9e;
+    border: 2px solid rgb(124, 120, 120);
               }
               .forms{
                 display: flex;
