@@ -21,7 +21,7 @@
                 flex-direction: column;
               }
               .forms input{
-                border: 1px solid ;
+                border: 1px solid gray;
                 margin: 15px 5px ;
                 padding: 10px 10px  ;
               }
