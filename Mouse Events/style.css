@@ -18,7 +18,10 @@
                 margin-top: 100px;
                 margin-left:490px;
                 border-radius: 5px;
-                box-shadow: rgba(rgb(34, 33, 33), rgb(52, 53, 52), rgb(123, 123, 126), alpha);
+             border-radius: 50px;
+background: #39393c;
+box-shadow:  20px 20px 53px #303033,
+             -20px -20px 53px #424245;
                 border: 2px solid rgb(124, 120, 120);
               }
               .forms{
