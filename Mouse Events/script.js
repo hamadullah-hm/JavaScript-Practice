@@ -6,5 +6,5 @@ function action() {
 let button = document.getElementById("changeBtn");
 
 button.addEventListener("click", function() {
-    document.body.style.backgroundColor = "pink";
+    document.body.style.backgroundColor = "black";
 });
