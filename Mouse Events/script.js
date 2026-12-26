@@ -5,6 +5,6 @@ function action() {
 
 let button = document.getElementbyid("changeBtn");
 
-button.addEventlistner("click", function(){
+button.addEventlistner("click", function() {
     document.body.style.backgroundColor = "red";
 })
