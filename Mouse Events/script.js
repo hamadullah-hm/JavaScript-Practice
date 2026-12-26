@@ -3,7 +3,7 @@ function action() {
     
 }
 
-let button = document.getElementbyid("changebtn");
+let button = document.getElementbyid("changeBtn");
 
 button.addEventlistner("click,function()"{
     document.body.style.backgroundColor = "red";
