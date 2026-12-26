@@ -3,4 +3,4 @@ function action() {
     
 }
 
-button.addEventlistner("click,function")
+button.addEventlistner("click,function()")
