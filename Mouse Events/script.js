@@ -4,5 +4,5 @@ function action() {
 }
 
 button.addEventlistner("click,function()"{
-    document.body.style.backg
+    document.body.style.backgroundColor = "red";
 })
