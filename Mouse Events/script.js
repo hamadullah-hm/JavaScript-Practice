@@ -4,5 +4,5 @@ function action() {
 }
 
 button.addEventlistner("click,function()"{
-    document.body.sy
+    document.body.style.backg
 })
