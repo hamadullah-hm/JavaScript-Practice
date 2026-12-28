@@ -13,6 +13,6 @@ function action2(){
     alert("Congratulation Your Function Activated🎉✨");
 }
 
-function click(){
+function btn(){
     console.log("Onclick activated");
 };
