@@ -12,3 +12,5 @@ button.addEventListener("click", function() {
 function action2(){
     alert("Congratulation Your Function Activated🎉✨");
 }
+
+function click()
