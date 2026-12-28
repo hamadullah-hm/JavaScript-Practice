@@ -14,5 +14,5 @@ function action2(){
 }
 
 function click(){
-    alert("On")
+    alert("Onclick Activated");
 }
