@@ -14,5 +14,5 @@ function action2(){
 }
 
 function btn(){
-    console.log("Onclick activated");
+    alert("Onclick activated");
 };
