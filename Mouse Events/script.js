@@ -9,6 +9,6 @@ button.addEventListener("click", function() {
     document.body.style.backgroundColor = "black";
 });
 
-function alert(){
+function (){
     alert("Function Activated");
 }
