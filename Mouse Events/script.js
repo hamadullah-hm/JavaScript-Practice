@@ -14,5 +14,5 @@
 // }
 
 function click(){
-    alert("Onclick Activated");
+    console.log("Onclick Activated");
 }
