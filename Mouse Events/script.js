@@ -15,4 +15,4 @@ function action2(){
 
 function click(){
     alert("Onclick Activated");
-} 
+} ;
