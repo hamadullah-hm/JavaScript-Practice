@@ -1,17 +1,17 @@
-// function action() {
-//     alert("Congratulations🎉✨")
+function action() {
+    alert("Congratulations🎉✨")
     
-// }
+}
 
-// let button = document.getElementById("changeBtn");
+let button = document.getElementById("changeBtn");
 
-// button.addEventListener("click", function() {
-//     document.body.style.backgroundColor = "black";
-// });
+button.addEventListener("click", function() {
+    document.body.style.backgroundColor = "black";
+});
 
-// function action2(){
-//     alert("Congratulation Your Function Activated🎉✨");
-// }
+function action2(){
+    alert("Congratulation Your Function Activated🎉✨");
+}
 
 function click(){
     console.log("Onclick Activated");
